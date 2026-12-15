@@ -48,7 +48,7 @@ if ($location === null || $intent === null || strlen($service) > 120) {
     respond(422, 'Please reopen the enquiry form and try again.');
 }
 
-$private = dirname(__DIR__) . '/twenty7-private';
+$private = dirname(__DIR__, 2) . '/twenty7-private';
 $passwordFile = $private . '/smtp.php';
 $loader = $private . '/vendor/autoload.php';
 if (!is_readable($passwordFile) || !is_readable($loader)) {

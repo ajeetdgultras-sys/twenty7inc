@@ -1,9 +1,17 @@
-# Twenty7 Inc. landing pages on Hostinger
+# Deploy Twenty7 Inc. landing pages on Hostinger
 
-1. Create a dedicated landing-page subdomain in Hostinger and enable HTTPS. The pages use root-relative links, so place the contents of `public_html` at that subdomain's document root.
-2. Create a directory called `twenty7-private` next to that document root, outside the folder served by the website. Copy the contents of the package's `private` directory into it.
-3. Use PHP 8.2 or newer. In the private directory, run `composer install --no-dev --optimize-autoloader` to install PHPMailer.
-4. Copy `smtp.example.php` to `smtp.php` inside the private directory. Set a newly issued Google app password for access@digitalultras.com and restrict the file to the hosting account. Do not upload the credential file to the document root.
-5. Submit a test enquiry from the deployed site. Confirm that both inboxes receive it and that the visitor reaches /thank-you/. The form redirects only after Gmail SMTP accepts the email.
+1. In Hostinger, find the existing document root for **twenty7inc.in**. Copy only the contents of this repository's `public_html/ad/` into an `ad/` folder inside that document root. Leave the main site's root files in place.
+2. Next to the domain's document root, create `twenty7-private/` outside the web-accessible folder. Copy the contents of this repository's `private/` directory into it.
+3. Use PHP 8.2 or newer. In `twenty7-private/`, run `composer install --no-dev --optimize-autoloader`.
+4. Copy `smtp.example.php` to `smtp.php` inside `twenty7-private/` and enter a newly issued Google app password for access@digitalultras.com. Keep `smtp.php` outside the document root and out of Git.
+5. Test the five URLs below, then submit a test enquiry. Confirm both inboxes receive the email and the browser reaches `/ad/thank-you/` after Gmail SMTP accepts the message. If a path is intercepted by a CMS route, check that the server is configured to serve existing files and directories under `/ad/`.
 
-The SMTP endpoint sends to contact.2wenty7@gmail.com and access@digitalultras.com. The visitor email is used only for Reply-To. The original ChatGPT Sites preview is separate from this package.
+| Page | URL path |
+| --- | --- |
+| Delhi NCR | `/ad/` |
+| Noida | `/ad/pr-agency-in-noida/` |
+| Gurugram | `/ad/pr-agency-in-gurugram/` |
+| Faridabad | `/ad/pr-agency-in-faridabad/` |
+| India | `/ad/pr-agency-in-india/` |
+
+The endpoint is `/ad/enquiry.php`. Notifications go to contact.2wenty7@gmail.com and access@digitalultras.com. The visitor's email is used for Reply-To.
