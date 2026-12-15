@@ -1,0 +1,4 @@
+smtp.php
+vendor/
+.env
+.env.*

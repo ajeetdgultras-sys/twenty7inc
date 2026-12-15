@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Twenty7 Inc is a Delhi PR agency for startups and established businesses. Discuss media relations, digital PR, corporate communications and more.">
+<title>PR Agency in Delhi | Twenty7 Inc.</title>
+<style>
+* { box-sizing:border-box }
+:root { color-scheme:light; font-family:Arial, sans-serif; --ink:#141414; --red:#bd0d0d; --red-hover:#9d0808; color:var(--ink); background:#fff }
+body { margin:0 }
+a { color:inherit }
+.frame { width:min(1240px,calc(100% - 96px)); margin:auto }
+header { background:#fff; color:var(--ink); border-top:5px solid var(--red); border-bottom:1px solid #e5dfdf }
+header .frame { min-height:96px; display:flex; align-items:center; justify-content:space-between; gap:16px }
+.brand img { display:block; width:192px; height:auto; border-radius:2px }
+.desktop-nav { display:flex; flex-wrap:wrap; justify-content:center; gap:clamp(12px,1.7vw,26px) }
+.desktop-nav a { text-decoration:none; font-weight:700; font-size:15px }
+.desktop-nav a:hover { color:var(--red) }
+.mobile-call { display:none }
+.header-actions { display:flex; align-items:center; gap:10px }
+.header-actions .button { width:auto; margin:0; white-space:nowrap; min-height:44px; padding:10px 16px }
+.call-button { background:var(--ink); color:#fff }
+.call-button:hover { background:#303030 }
+.hero { position:relative; min-height:calc(100svh - 102px); display:grid; align-items:center; color:var(--ink); isolation:isolate; overflow:clip; background:#f3f0ef }
+.hero::before { content:""; position:absolute; z-index:-1; inset:0; filter:grayscale(1); background:linear-gradient(90deg,#f3f1ef 28%,#f3f1eff5 51%,#f3f1efa8 78%,#f3f1ef70),url(twenty7-team.webp) right center / min(70%, 850px) auto no-repeat }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(340px,440px); gap:clamp(38px,7vw,112px); align-items:center; padding:clamp(44px,6vw,88px) 0 }
+.hero-copy { position:relative; isolation:isolate }
+.hero-copy::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:-36px -20px -26px -26px;
+  background:radial-gradient(circle, #bd0d0d26 0 1px, transparent 1.3px) 0 0 / 15px 15px;
+  mask-image:radial-gradient(ellipse at 85% 15%, #000 0%, transparent 64%);
+  pointer-events:none;
+}
+.hero-watermark {
+  position:absolute;
+  z-index:-1;
+  right:-15px;
+  bottom:10%;
+  font:700 clamp(6rem, 13vw, 12rem)/.8 Georgia,serif;
+  letter-spacing:-.09em;
+  color:#bd0d0d12;
+  pointer-events:none;
+  user-select:none;
+}
+@media(max-width:850px) {
+  .hero-copy::before { inset:-20px 0 -12px -8px }
+  .hero-watermark { right:0; color:#bd0d0d0d }
+}
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(3rem,6vw,5.5rem); line-height:.99; letter-spacing:-.065em; max-width:700px }
+h1 span { display:block; color:var(--red) }
+.intro { color:#363131; max-width:520px; font-size:clamp(1.0625rem,1.5vw,1.25rem); line-height:1.6; margin-top:26px }
+.actions .button { width:auto; margin:0 }
+.actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px }
+.button { padding:14px 19px; min-height:50px; border:1px solid transparent; border-radius:6px; display:inline-flex; align-items:center; justify-content:center; font:700 15px Arial,sans-serif; text-decoration:none; cursor:pointer }
+.primary { background:var(--red); color:#fff }
+.primary:hover { background:var(--red-hover) }
+.secondary { border-color:var(--ink); color:var(--ink); background:#ffffff36 }
+.secondary:hover { background:#fff }
+.coverage { margin-top:32px; border-top:1px solid #a6a0a0; padding-top:17px; font-size:14px; color:#363131; width:fit-content }
+.card { color:#fff; background:var(--red); padding:clamp(18px,2.1vw,27px); border-radius:9px; box-shadow:0 18px 42px #2400002b; scroll-margin-top:16px }
+.enquiry-dialog { position:fixed; width:min(440px,calc(100% - 32px)); max-height:calc(100dvh - 32px); margin:auto; border:0; }
+.enquiry-dialog::backdrop { background:#111b }
+.close-dialog { position:absolute; inset:12px 12px auto auto; display:grid; place-items:center; width:44px; height:44px; margin:0; padding:0; border:1px solid #fff9; border-radius:6px; background:transparent; color:#fff; font-size:24px; line-height:1; cursor:pointer }
+.card h2 { font-size:clamp(1.45rem,2.4vw,1.85rem); line-height:1.12; letter-spacing:-.045em }
+.enquiry-dialog h2 { padding-right:46px; overflow-wrap:anywhere }
+.card p { font-size:15px; color:#fff; line-height:1.5; margin:6px 0 13px }
+.fields { display:grid; gap:10px }
+label { display:grid; gap:4px; font-size:14px; font-weight:700 }
+input { width:100%; min-height:44px; border:1px solid #c9c9d2; border-radius:5px; background:#fff; padding:9px 11px; font:inherit; font-size:16px; font-weight:400; color:var(--ink) }
+button { width:100%; margin-top:17px }
+.card .button { margin-top:12px; min-height:46px; padding-block:10px; background:var(--ink); color:#fff }
+.card .button:hover { background:#303030 }
+:focus-visible { outline:3px solid var(--ink); outline-offset:3px }
+.card :focus-visible { outline-color:#fff }
+@media(max-width:850px) {
+.frame { width:calc(100% - 44px) }
+header .frame { min-height:74px }
+.desktop-nav,.header-actions { display:none }
+.brand img { width:150px }
+.mobile-call { display:grid; place-items:center; width:44px; height:44px; flex:none; border-radius:50%; background:var(--red); color:#fff; text-decoration:none; font-size:23px; line-height:1 }
+.layout { grid-template-columns:minmax(0,1fr); width:min(620px,calc(100% - 44px)); gap:26px; padding-block:36px }
+.hero::before { background:linear-gradient(180deg,#f3f1efde,#f3f1ef 60%),url(twenty7-team.webp) right top / auto 66% no-repeat }
+
+}
+@media(max-width:520px) {
+.frame,.layout { width:calc(100% - 32px) }
+.actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+.actions .button { width:100%; padding-inline:7px; font-size:14px; text-align:center }
+.layout { padding-block:30px }
+h1 { font-size:clamp(2.35rem,10.5vw,3.45rem); line-height:1.04 }
+.intro { margin-top:16px; font-size:1rem; line-height:1.55 }
+.actions { margin-top:20px }
+.coverage { width:100%; margin-top:21px; padding-top:12px; line-height:1.45 }
+.card { padding:18px }
+}
+.logos { background:#fff; padding:30px 0 36px; color:var(--ink); border-top:4px solid var(--red) }
+.logo-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:17px }
+.logo-heading h2 { font-size:clamp(1.25rem,2vw,1.65rem) }
+.motion { width:auto; margin:0; background:transparent; border:1px solid #bdbdc7; border-radius:5px; min-height:38px; padding:5px 12px; color:inherit; cursor:pointer }
+.logo-window { overflow:hidden }
+.logo-track { display:flex; width:max-content; animation:slide-logos 48s linear infinite }
+.logo-window:hover .logo-track, .logos.is-paused .logo-track { animation-play-state:paused }
+.logo-list { display:flex; gap:14px; list-style:none; margin:0; padding:0 14px 0 0 }
+.logo-list li { display:grid; place-items:center; min-width:clamp(180px,20vw,224px); min-height:104px; padding:12px 14px; border:1px solid #dedee7; border-radius:8px; background:#fff; font-size:19px; font-weight:800; letter-spacing:-.03em }
+.logo-list img { display:block; width:clamp(150px,17vw,190px); height:76px; object-fit:contain }
+@keyframes slide-logos { to { transform:translateX(-50%) } }
+@media(prefers-reduced-motion:reduce) {
+.logo-track { animation:none }
+.logo-list[aria-hidden] { display:none }
+.logo-window { overflow-x:auto }
+.motion { display:none }
+}
+
+.offer { padding:clamp(48px,7vw,94px) 0; background:#f6f3f2; border-top:1px solid #e7ddda }
+.offer-heading { display:grid; grid-template-columns:1fr minmax(0,460px); gap:12px 32px; align-items:end; margin-bottom:30px }
+.offer-heading h2 { font-size:clamp(2.35rem,5vw,4.4rem); line-height:1; letter-spacing:-.065em }
+.offer-heading p,.offer-card p { line-height:1.6; color:#514747 }
+.offer-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px }
+.offer-card { display:flex; flex-direction:column; align-items:stretch; padding:clamp(20px,2.5vw,32px); border:1px solid #e7ddda; border-top:3px solid var(--red); border-radius:8px; background:#fff }
+.offer-icon { display:grid; place-items:center; width:45px; height:45px; border-radius:8px; background:#fae9e7; color:var(--red); font:700 25px Georgia,serif }
+.offer-card h3 { margin:16px 0 9px; font-size:1.25rem; line-height:1.2; letter-spacing:-.025em }
+.offer-card ul { list-style:none; margin:17px 0 0; padding:15px 0 0; border-top:1px solid #eee5e3; display:grid; gap:8px }
+.offer-card-footer { margin-top:auto; padding-top:20px }
+.offer-card-footer .button { width:100%; margin:0 }
+.offer-card li { position:relative; padding-left:14px; line-height:1.45; font-size:.9375rem }
+.offer-card li::before { content:""; position:absolute; top:.61em; left:0; width:5px; height:5px; border-radius:50%; background:var(--red) }
+.offer-cta { margin-top:20px; padding:22px clamp(20px,3vw,32px); border-radius:8px; background:var(--ink); color:#fff; display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between }
+.offer-cta p { max-width:520px; line-height:1.5 }
+.offer-cta .button { width:auto; margin:0 }
+.offer-cta .button:focus-visible { outline-color:#fff }
+@media(max-width:950px) {
+  .offer-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:620px) {
+  .offer-heading,.offer-grid { grid-template-columns:minmax(0,1fr) }
+  .offer-cta .button { width:100% }
+}
+
+.why { padding:clamp(52px,7vw,94px) 0; background:#fff; color:var(--ink) }
+.why-layout { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(28px,6vw,84px); align-items:center }
+.why-photo { position:relative; margin:0; border-radius:12px; overflow:hidden; background:#f4e8e6; min-height:470px; border-bottom:6px solid var(--red) }
+.why-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 53% }
+.why h2 { font-size:clamp(2.35rem,4.25vw,3.8rem); letter-spacing:-.06em; line-height:1.04 }
+.why-intro > p { max-width:560px; margin-top:13px; color:#514747; line-height:1.6 }
+.why-points { margin:22px 0 0; padding:0; list-style:none; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 22px }
+.why-points li { border-top:1px solid #e7d9d6; padding:15px 0 }
+.why-points h3 { margin:0 0 6px; font-size:1.075rem; line-height:1.25 }
+.why-points p { color:#514747; line-height:1.55 }
+.why .button { width:auto; margin-top:9px }
+.why-short { display:none }
+@media(max-width:760px) {
+  .why { padding-block:39px }
+  .why-layout { grid-template-columns:minmax(0,1fr); gap:14px }
+  .why-intro { display:contents }
+  .why h2 { grid-row:1; font-size:clamp(1.95rem,7.3vw,2.85rem); text-wrap:balance }
+  .why-photo { grid-row:2; min-height:0; height:clamp(136px,38vw,235px); border-bottom-width:4px }
+  .why-intro > p,.why-points p,.why-full { display:none }
+  .why-short { display:inline }
+  .why-points { grid-row:3; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:0 }
+  .why-points li { display:flex; align-items:center; gap:8px; min-height:54px; padding:9px; border:1px solid #e7d9d6; border-radius:7px; background:#fff8f7 }
+  .why-points li::before { content:""; width:13px; height:8px; flex:none; border-left:2px solid var(--red); border-bottom:2px solid var(--red); transform:translateY(-2px) rotate(-45deg) }
+  .why-points h3 { margin:0; font-size:clamp(.875rem,3.4vw,1rem) }
+  .why .button { grid-row:4; width:100%; margin:0 }
+}
+@media(min-width:851px) {
+  .logos { padding:clamp(42px,5vw,66px) 0; background:#f7f4f3 }
+  .logo-heading { display:block; text-align:center; margin-bottom:28px }
+  .logo-heading h2 { font-size:clamp(2.3rem,4vw,3.6rem); line-height:1.05; letter-spacing:-.055em }
+  .logos .motion,.logo-list[aria-hidden] { display:none }
+  .logo-window { overflow:visible }
+  .logo-track { display:block; width:auto; animation:none }
+  .logo-list { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); padding:0; gap:14px }
+  .logo-list li { min-width:0; min-height:clamp(100px,10vw,138px); padding:16px; border-color:#e8deda; box-shadow:0 3px 10px #26131308 }
+  .logo-list img { width:100%; height:clamp(54px,6vw,80px); max-width:174px }
+}
+.media-showcase,.industry-showcase { padding:clamp(45px,7vw,90px) 0 }
+.showcase-heading { max-width:740px; margin:0 auto 30px; text-align:center }
+.showcase-heading h2,.industry-showcase h2 { font-size:clamp(2.35rem,5vw,4.2rem); line-height:1.05; letter-spacing:-.06em }
+.showcase-heading p { margin-top:14px; color:#514747; line-height:1.65 }
+
+
+
+
+
+
+
+
+.industry-showcase { background:#f5efed; border-top:1px solid #e7ddda }
+.industry-list { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px }
+.industry-card { min-width:0; overflow:hidden; background:#fff; border:1px solid #e5d8d4; border-radius:10px; box-shadow:0 3px 10px #26131308 }
+.industry-copy { padding:clamp(17px,2vw,25px) }
+.industry-card h3 { margin:0 0 9px; font-size:1.15rem; line-height:1.2 }
+.industry-card p { color:#514747; line-height:1.55 }
+.industry-icon {
+  position:relative; isolation:isolate; display:grid; place-items:center; min-height:clamp(94px,9vw,132px); overflow:hidden;
+  color:#a51417; background:linear-gradient(125deg,#fff3ef,#f5d9d6); border-bottom:1px solid #ecd3cf;
+}
+.industry-icon::before {
+  content:""; position:absolute; z-index:-1; inset:0;
+  background:radial-gradient(circle,#a5141729 1px,transparent 1.4px) right center / 12px 12px;
+  mask-image:linear-gradient(110deg,transparent 14%,#000 100%);
+}
+.industry-icon::after {
+  content:""; position:absolute; z-index:-1; width:210px; aspect-ratio:1; right:-88px; bottom:-150px;
+  border:1px solid #a5141740; border-radius:50%; box-shadow:0 0 0 14px #a5141710,0 0 0 29px #a514170d;
+}
+.industry-icon svg {
+  width:68px; height:68px; padding:13px; border:1px solid #a5141727; border-radius:19px;
+  background:#fff9f7; box-shadow:0 5px 17px #65101216;
+}
+.industry-card:nth-child(4n+2) .industry-icon,.industry-card:nth-child(4n+3) .industry-icon { background:linear-gradient(130deg,#f5e8e7,#ead5d4) }
+.industry-cta { text-align:center; margin-top:26px }
+.industry-cta .button { margin:0; width:auto }
+@media(max-width:1000px) {
+  .industry-list { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:760px) {
+
+  .showcase-heading { text-align:left }
+}
+@media(max-width:520px) {
+  .industry-list { grid-template-columns:minmax(0,1fr) }
+  .industry-cta .button { width:100% }
+}
+ .media-slider-controls { display:flex; justify-content:flex-end; margin-bottom:9px }
+.media-slider-window { overflow:hidden }
+.media-logo-track { display:flex; width:max-content; animation:slide-logos 28s linear infinite }
+.media-slider.is-paused .media-logo-track,.media-slider-window:hover .media-logo-track { animation-play-state:paused }
+.media-logo-list { display:flex; gap:13px; margin:0; padding:0 13px 0 0; list-style:none }
+.media-logo-list li { display:grid; place-items:center; width:clamp(154px,18vw,232px); height:108px; padding:16px; border:1px solid #e7ddda; border-radius:8px; background:#fff }
+.media-logo-list img { display:block; width:100%; height:70px; object-fit:contain }
+@media(prefers-reduced-motion:reduce) {
+  .media-logo-track { animation:none }
+  .media-logo-list[aria-hidden] { display:none }
+  .media-slider-window { overflow-x:auto }
+}
+
+.pr-process { padding:clamp(50px,7vw,94px) 0; background:#fff }
+.pr-process .showcase-heading h2 { text-wrap:balance }
+.process-steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; list-style:none; margin:34px 0 0; padding:0 }
+.process-steps li { position:relative; padding:0 12px 0 0 }
+.process-steps li:not(:last-child)::after { content:""; position:absolute; top:21px; left:57px; right:-7px; height:1px; background:#dec1bd }
+.process-number { display:grid; place-items:center; width:44px; height:44px; border-radius:50%; background:var(--red); color:#fff; font-weight:700 }
+.process-steps h3 { margin:16px 0 8px; font-size:1.22rem; line-height:1.2 }
+.process-steps p { color:#514747; line-height:1.6 }
+.process-action { text-align:center; margin-top:26px }
+.process-action .button { width:auto; margin:0 }
+@media(max-width:760px) {
+  .process-steps { grid-template-columns:minmax(0,1fr); gap:0 }
+  .process-steps li { padding:0 0 24px 61px }
+  .process-steps li:last-child { padding-bottom:0 }
+  .process-number { position:absolute; left:0; top:0 }
+  .process-steps h3 { margin-top:3px }
+  .process-steps li:not(:last-child)::after { top:51px; left:21px; bottom:7px; right:auto; width:1px; height:auto }
+}
+
+.pr-faq { padding:clamp(50px,7vw,94px) 0; background:#f5efed; border-top:1px solid #e7ddda }
+.pr-faq .showcase-heading h2 { text-wrap:balance }
+.faq-list { width:min(100%,860px); margin-inline:auto; display:grid; gap:10px }
+.faq-list details { background:#fff; border:1px solid #e5d8d4; border-radius:8px }
+.faq-list details[open] { border-color:#cc8e8b }
+.faq-list summary { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; min-height:56px; font-weight:700; line-height:1.35; cursor:pointer; list-style:none }
+.faq-list summary::-webkit-details-marker { display:none }
+.faq-list summary::after { content:""; flex:none; width:14px; height:14px; background:linear-gradient(var(--red),var(--red)) center / 14px 2px no-repeat,linear-gradient(var(--red),var(--red)) center / 2px 14px no-repeat }
+.faq-list details[open] summary::after { background-size:14px 2px,0 0 }
+.faq-list p { padding:0 20px 18px; color:#514747; line-height:1.65 }
+.faq-action { text-align:center; margin-top:24px }
+.faq-action .button { width:auto; margin:0 }
+
+.office-contact { padding:clamp(48px,7vw,94px) 0; background:#fff }
+.office-layout { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); grid-template-areas:"map form"; gap:20px; align-items:stretch }
+.office-map { grid-area:map; display:grid; grid-template-rows:minmax(280px,1fr) auto; overflow:hidden; border:1px solid #e7ddda; border-radius:9px; background:#f5efed }
+.office-map iframe { display:block; width:100%; height:100%; border:0 }
+.office-map a { padding:12px 16px; color:var(--red); background:#fff; font-weight:700 }
+.office-enquiry { grid-area:form }
+.office-enquiry h3 { margin:0; font-size:clamp(1.4rem,2.5vw,1.85rem); line-height:1.12; letter-spacing:-.045em }
+@media(max-width:760px) {
+  .office-layout { grid-template-columns:minmax(0,1fr); grid-template-areas:"form" "map" }
+  .office-map { grid-template-rows:300px auto }
+}
+
+.page-footer { padding:clamp(38px,5vw,68px) 0 23px; border-top:4px solid var(--red); background:#080808; color:#fff }
+.footer-layout { display:grid; grid-template-columns:minmax(0,1.13fr) minmax(0,.84fr) minmax(0,.74fr) minmax(0,1.25fr); gap:clamp(18px,3vw,46px) }
+.footer-layout > * { min-width:0 }
+.footer-about p { max-width:275px; color:#dedede; line-height:1.6 }
+.footer-layout h2 { margin:0 0 19px; font-size:clamp(1.05rem,1.6vw,1.35rem); text-transform:uppercase; line-height:1.2 }
+.footer-layout h2::after { content:""; display:block; width:39px; height:3px; margin-top:10px; background:#e33131 }
+.footer-layout ul { display:grid; gap:9px; margin:0; padding:0; list-style:none; color:#dedede }
+.footer-layout a { color:inherit; text-decoration:none; overflow-wrap:anywhere }
+.footer-layout a:hover { text-decoration:underline }
+.footer-contact address { font-style:normal; line-height:1.55 }
+.footer-brand { display:inline-block; margin-bottom:16px; border-radius:3px; background:#fff; padding:5px 7px }
+.footer-brand img { display:block; width:132px; height:auto }
+.page-footer a:focus-visible { outline-color:#fff }
+.footer-copyright { margin-top:32px; padding-top:18px; border-top:1px solid #ffffff38; color:#dedede; text-align:center; font-size:.875rem }
+@media(max-width:850px) {
+  .footer-layout { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:28px }
+}
+@media(max-width:480px) {
+  .footer-layout { gap:24px 14px }
+  .footer-about,.footer-contact { grid-column:1 / -1 }
+}
+
+.floating-contact a { position:fixed; z-index:10; display:grid; place-items:center; bottom:calc(18px + env(safe-area-inset-bottom,0px)); width:52px; height:52px; border:2px solid #fff; border-radius:50%; color:#fff; box-shadow:0 5px 17px #0004; text-decoration:none }
+.floating-contact svg { width:26px; height:26px }
+.floating-call { left:calc(18px + env(safe-area-inset-left,0px)); background:var(--red) }
+.floating-call:hover { background:var(--red-hover) }
+.floating-whatsapp { right:calc(18px + env(safe-area-inset-right,0px)); background:#087a43 }
+.floating-whatsapp:hover { background:#056337 }
+@media(max-width:600px) {
+  .floating-contact a { bottom:calc(12px + env(safe-area-inset-bottom,0px)); width:48px; height:48px }
+  .floating-call { left:calc(12px + env(safe-area-inset-left,0px)) }
+  .floating-whatsapp { right:calc(12px + env(safe-area-inset-right,0px)) }
+  .page-footer { padding-bottom:calc(76px + env(safe-area-inset-bottom,0px)) }
+}
+
+.client-reviews { padding:clamp(46px,7vw,86px) 0; background:#f8f6f5; border-block:1px solid #eadedb }
+.reviews-heading { display:flex; align-items:end; justify-content:space-between; gap:14px; margin-bottom:22px }
+.reviews-heading h2 { font-size:clamp(2.15rem,4.8vw,4rem); line-height:1.05; letter-spacing:-.055em }
+.reviews-heading p { color:#514747; line-height:1.5; margin-top:9px }
+.review-controls:not([hidden]) { display:flex; flex:none; gap:8px }
+.review-controls button { width:44px; height:44px; margin:0; border:1px solid var(--red); border-radius:50%; background:var(--red); color:#fff; font:700 27px/1 Arial,sans-serif; cursor:pointer }
+.review-controls button:disabled { background:#fff; color:#715b59; border-color:#ddceca; cursor:default }
+.google-rating { display:inline-flex; align-items:center; max-width:100%; gap:12px; margin:0 0 14px; padding:10px 15px; background:#fff; border:1px solid #e7dedb; border-radius:9px; color:var(--ink); text-decoration:none }
+.google-rating:hover { border-color:var(--red) }
+.google-rating svg { width:32px; height:32px; flex:none }
+.google-rating strong,.google-rating small { display:block }
+.google-rating small { color:#514747; margin-top:3px; font-size:.875rem }
+.review-track { display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 16px) / 2); gap:16px; margin:0; padding:4px 2px 18px; list-style:none; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth }
+.review-card { display:flex; flex-direction:column; justify-content:flex-start; gap:16px; min-width:0; padding:clamp(20px,3vw,34px); background:#fff; border:1px solid #e7d8d4; border-radius:14px; box-shadow:0 5px 12px #321b1410; scroll-snap-align:start }
+.review-card > p { font-size:clamp(1.02rem,1.7vw,1.22rem); line-height:1.55 }
+.review-author { display:flex; align-items:center; gap:11px; padding-bottom:14px; border-bottom:1px solid #eee3df }
+.review-avatar { display:grid; place-items:center; width:44px; height:44px; flex:none; border-radius:50%; background:#fae8e6; color:#9a1515; font-weight:700 }
+.review-author h3 { margin:0 0 3px; font-size:1rem }
+.review-author p { color:#514747; font-size:.9rem; line-height:1.35 }
+@media(max-width:640px) {
+  .review-track { grid-auto-columns:100% }
+  .reviews-heading { align-items:start; flex-wrap:wrap }
+}
+@media(prefers-reduced-motion:reduce) {
+  .review-track { scroll-behavior:auto }
+}
+.form-status[hidden] { display:none }
+.office-enquiry .form-status { color:#8f0a0a }
+</style>
+</head>
+<body>
+<header><div class="frame">
+  <div class="brand"><img src="xxvii-logo.png" width="186" height="68" alt="Twenty7 Inc."></div>
+  <nav class="desktop-nav" aria-label="Main menu">
+    <a href="#home">Home</a>
+    <a href="#clients">Our Clients</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+  <a class="mobile-call" href="tel:+919953720444" aria-label="Call Twenty7 Inc. at +91 99537 20444"><span aria-hidden="true">&#9742;&#65038;</span></a>
+  <div class="header-actions">
+    <button class="button primary" type="button" aria-haspopup="dialog" data-enquiry="quote">Get Custom Quote</button>
+    <a class="button call-button" href="tel:+919953720444" aria-label="Call Now at +91 99537 20444">Call Now</a>
+  </div>
+</div></header>
+<main>
+<section class="hero" id="home" aria-labelledby="headline">
+  <div class="frame layout">
+    <div class="hero-copy">
+      <span class="hero-watermark" aria-hidden="true">XXVII</span>
+      <h1 id="headline">PR Agency <span>in Delhi NCR</span></h1>
+      <p class="intro">Build credibility with the people who matter to your business. Twenty7 Inc. helps startups and established brands plan media outreach, communicate company news, and manage their reputation.</p>
+      <div class="actions">
+        <button class="button primary" type="button" aria-haspopup="dialog" data-enquiry="quote">Get Free Quote</button>
+        <button class="button secondary" type="button" aria-haspopup="dialog" data-enquiry="plan">Get PR Plan Now</button>
+      </div>
+      <p class="coverage">Serving Delhi, Gurugram, Noida and clients across India</p>
+    </div>
+    <div class="card" id="enquiry">
+      <h2>Discuss Your PR Goals</h2>
+      <p>Tell us how we can help and request a callback.</p>
+      <form class="lead-form" id="callback-form" method="post" action="/enquiry.php">
+        <input type="hidden" name="website" value="">
+        <p class="form-status" role="status" hidden></p>
+        <input type="hidden" name="enquiry_intent" value="callback">
+        <div class="fields">
+          <label>Full name <input name="name" autocomplete="name" required placeholder="Your name"></label>
+          <label>Work email <input type="email" name="email" autocomplete="email" required placeholder="you@company.com"></label>
+          <label>Phone number <input type="tel" name="phone" autocomplete="tel" minlength="7" maxlength="24" pattern="(?=(?:[^0-9]*[0-9]){7,})[+0-9\(\)\s\-]{7,24}" required placeholder="+91"></label>
+          <label>Company Name <input name="company" autocomplete="organization" required pattern=".*\S.*" placeholder="Your company name"></label>
+        </div>
+        <button class="button primary" type="submit">Request My Callback</button>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="logos" id="clients" aria-labelledby="logo-title">
+  <div class="frame">
+    <div class="logo-heading"><h2 id="logo-title">Our Clients</h2><button type="button" class="motion" aria-label="Pause logo animation"><span aria-hidden="true">Ⅱ</span></button></div>
+    <div class="logo-window">
+      <div class="logo-track">
+        <ul class="logo-list"><li><img src="client-logos/godrej-properties.webp" alt="Godrej Properties" width="211" height="45"></li><li><img src="client-logos/no-broker.webp" alt="NoBroker" width="300" height="56"></li><li><img src="client-logos/max-healthcare.webp" alt="Max Healthcare" width="360" height="120"></li><li><img src="client-logos/medibuddy.webp" alt="MediBuddy" width="350" height="84"></li><li><img src="client-logos/denver.webp" alt="Denver" width="360" height="63"></li><li><img src="client-logos/hari-darshan.webp" alt="Hari Darshan" width="300" height="144"></li><li><img src="client-logos/nova-dairy.webp" alt="Nova Dairy Products" width="193" height="118"></li><li><img src="client-logos/manav-rachna.webp" alt="Manav Rachna" width="277" height="108"></li><li><img src="client-logos/bachpan.webp" alt="Bachpan" width="300" height="159"></li><li><img src="client-logos/makons.webp" alt="Makons" width="260" height="95"></li><li><img src="client-logos/intellipaat.webp" alt="Intellipaat" width="108" height="39"></li><li><img src="client-logos/udyog-software.webp" alt="Udyog Software" width="236" height="51"></li></ul>
+        <ul class="logo-list" aria-hidden="true"><li><img alt="" src="client-logos/godrej-properties.webp" width="211" height="45"></li><li><img alt="" src="client-logos/no-broker.webp" width="300" height="56"></li><li><img alt="" src="client-logos/max-healthcare.webp" width="360" height="120"></li><li><img alt="" src="client-logos/medibuddy.webp" width="350" height="84"></li><li><img alt="" src="client-logos/denver.webp" width="360" height="63"></li><li><img alt="" src="client-logos/hari-darshan.webp" width="300" height="144"></li><li><img alt="" src="client-logos/nova-dairy.webp" width="193" height="118"></li><li><img alt="" src="client-logos/manav-rachna.webp" width="277" height="108"></li><li><img alt="" src="client-logos/bachpan.webp" width="300" height="159"></li><li><img alt="" src="client-logos/makons.webp" width="260" height="95"></li><li><img alt="" src="client-logos/intellipaat.webp" width="108" height="39"></li><li><img alt="" src="client-logos/udyog-software.webp" width="236" height="51"></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="offer" id="services" aria-labelledby="offer-title">
+  <div class="frame">
+    <div class="offer-heading">
+      <h2 id="offer-title">What We Offer</h2>
+      <p>PR support for the moments that shape how people see your business, from a product launch to a sensitive company announcement.</p>
+    </div>
+    <div class="offer-grid">
+      <article class="offer-card">
+        <span class="offer-icon" aria-hidden="true">◉</span>
+        <h3>Media Relations</h3>
+        <p>Earn attention for company news, milestones, and expert perspectives through targeted outreach to relevant journalists.</p>
+        <ul><li>Media mapping and story angles</li><li>Journalist outreach and interview coordination</li><li>Coverage monitoring and reporting</li></ul>
+        <div class="offer-card-footer">
+          <button class="button primary" type="button" aria-haspopup="dialog" aria-label="Enquire about Media Relations" data-enquiry="plan" data-service="Media Relations">Enquire Now</button>
+        </div>
+      </article>
+      <article class="offer-card">
+        <span class="offer-icon" aria-hidden="true">▤</span>
+        <h3>Corporate Communications</h3>
+        <p>Give leaders and teams a consistent way to explain company decisions, announcements, and changes to the people they affect.</p>
+        <ul><li>Corporate messaging and positioning</li><li>Leadership statements and talking points</li><li>Stakeholder communication materials</li></ul>
+        <div class="offer-card-footer">
+          <button class="button primary" type="button" aria-haspopup="dialog" aria-label="Enquire about Corporate Communications" data-enquiry="plan" data-service="Corporate Communications">Enquire Now</button>
+        </div>
+      </article>
+      <article class="offer-card" id="crisis-communications">
+        <span class="offer-icon" aria-hidden="true">◇</span>
+        <h3>Crisis Communications</h3>
+        <p>Prepare for sensitive situations and communicate clearly when a fast, coordinated response matters.</p>
+        <ul><li>Scenario planning and response protocols</li><li>Holding statements and media Q&amp;As</li><li>Spokesperson and stakeholder messaging</li></ul>
+        <div class="offer-card-footer">
+          <button class="button primary" type="button" aria-haspopup="dialog" aria-label="Enquire about Crisis Communications" data-enquiry="plan" data-service="Crisis Communications">Enquire Now</button>
+        </div>
+      </article>
+      <article class="offer-card">
+        <span class="offer-icon" aria-hidden="true">¶</span>
+        <h3>Press Releases &amp; Brand Storytelling</h3>
+        <p>Turn launches, milestones, and company developments into stories with a clear angle and supporting details.</p>
+        <ul><li>Press release writing and editing</li><li>Founder stories and brand narratives</li><li>Press kits and media briefing materials</li></ul>
+        <div class="offer-card-footer">
+          <button class="button primary" type="button" aria-haspopup="dialog" aria-label="Enquire about Press Releases &amp; Brand Storytelling" data-enquiry="plan" data-service="Press Releases &amp; Brand Storytelling">Enquire Now</button>
+        </div>
+      </article>
+      <article class="offer-card">
+        <span class="offer-icon" aria-hidden="true">◎</span>
+        <h3>Digital PR &amp; Online Reputation</h3>
+        <p>Build visibility across relevant online publications and keep track of how your brand is discussed online.</p>
+        <ul><li>Digital publication and creator outreach</li><li>Online mention and sentiment monitoring</li><li>Reputation messaging and response guidance</li></ul>
+        <div class="offer-card-footer">
+          <button class="button primary" type="button" aria-haspopup="dialog" aria-label="Enquire about Digital PR &amp; Online Reputation" data-enquiry="plan" data-service="Digital PR &amp; Online Reputation">Enquire Now</button>
+        </div>
+      </article>
+      <article class="offer-card" id="events-communications">
+        <span class="offer-icon" aria-hidden="true">✦</span>
+        <h3>Events &amp; Launch Communications</h3>
+        <p>Give product launches, events, and announcements a coordinated communications plan before, during, and after the event.</p>
+        <ul><li>Launch messaging and media invitations</li><li>Press briefings and interview coordination</li><li>Post-event follow-up and coverage reporting</li></ul>
+        <div class="offer-card-footer">
+          <button class="button primary" type="button" aria-haspopup="dialog" aria-label="Enquire about Events &amp; Launch Communications" data-enquiry="plan" data-service="Events &amp; Launch Communications">Enquire Now</button>
+        </div>
+      </article>
+    </div>
+    <div class="offer-cta">
+      <p>Tell us what you’re working on. We’ll help you identify the PR services that fit your goals.</p>
+      <button class="button primary" type="button" aria-haspopup="dialog" data-enquiry="plan">Get My PR Plan</button>
+    </div>
+  </div>
+</section>
+<section class="why" id="why-choose-us" aria-labelledby="why-title">
+  <div class="frame why-layout">
+    <figure class="why-photo">
+      <img src="twenty7-team.webp" alt="The Twenty7 Inc. team at work" width="508" height="750" loading="lazy">
+    </figure>
+    <div class="why-intro">
+      <h2 id="why-title">Why Choose Twenty7 Inc.?</h2>
+      <p>Get a PR plan that connects what your business has to say with what your audience and the media care about.</p>
+      <ul class="why-points">
+        <li>
+          <h3><span class="why-full">Story angles backed by evidence</span><span class="why-short">Credible story angles</span></h3>
+          <p>Turn milestones and customer insights into a clear pitch supported by the facts journalists need.</p>
+        </li>
+        <li>
+          <h3><span class="why-full">Outreach matched to your audience</span><span class="why-short">Targeted media outreach</span></h3>
+          <p>Target relevant outlets, from Delhi NCR newsrooms to national business media and trade publications.</p>
+        </li>
+        <li>
+          <h3><span class="why-full">Prepared spokespeople</span><span class="why-short">Media-ready leaders</span></h3>
+          <p>Give your leaders talking points and media Q&amp;As before interviews and announcements.</p>
+        </li>
+        <li>
+          <h3><span class="why-full">Reporting you can act on</span><span class="why-short">Clear reporting</span></h3>
+          <p>Know what was pitched, where coverage appeared, and which stories are worth pursuing next.</p>
+        </li>
+      </ul>
+      <button class="button primary" type="button" aria-haspopup="dialog" data-enquiry="plan">Get My PR Plan</button>
+    </div>
+  </div>
+</section>
+<section class="media-showcase" id="media" aria-labelledby="media-title">
+  <div class="frame">
+    <div class="showcase-heading">
+      <h2 id="media-title">Media Coverage &amp; Features</h2>
+    </div>
+    <div class="media-slider">
+      <div class="media-slider-controls"><button type="button" class="motion" aria-label="Pause media logos"><span aria-hidden="true">Ⅱ</span></button></div>
+      <div class="media-slider-window">
+        <div class="media-logo-track">
+          <ul class="media-logo-list"><li><img src="media-logos/economic-times.webp" width="480" height="44" alt="The Economic Times"></li><li><img src="media-logos/mint.webp" width="288" height="102" alt="Mint"></li><li><img src="media-logos/ndtv.webp" width="480" height="176" alt="NDTV"></li><li><img src="media-logos/aaj-tak.webp" width="335" height="240" alt="Aaj Tak"></li><li><img src="media-logos/hindustan-times.webp" width="480" height="62" alt="Hindustan Times"></li><li><img src="media-logos/financial-express.webp" width="480" height="56" alt="Financial Express"></li></ul>
+          <ul class="media-logo-list" aria-hidden="true"><li><img src="media-logos/economic-times.webp" width="480" height="44" alt=""></li><li><img src="media-logos/mint.webp" width="288" height="102" alt=""></li><li><img src="media-logos/ndtv.webp" width="480" height="176" alt=""></li><li><img src="media-logos/aaj-tak.webp" width="335" height="240" alt=""></li><li><img src="media-logos/hindustan-times.webp" width="480" height="62" alt=""></li><li><img src="media-logos/financial-express.webp" width="480" height="56" alt=""></li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="industry-showcase" id="industries" aria-labelledby="industries-title">
+  <div class="frame">
+    <div class="showcase-heading">
+      <h2 id="industries-title">Industries We Serve</h2>
+      <p>See the stories and announcements we help brands communicate across eight sectors.</p>
+    </div>
+    <div class="industry-list">
+      <article class="industry-card">
+        <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v10H4z M8 20h8 M12 16v4"></path></svg></span>
+        <div class="industry-copy">
+          <h3>Technology, AI &amp; SaaS</h3>
+          <p>Explain the problem your product solves through customer use cases, product announcements, and founder perspectives.</p>
+        </div>
+      </article>
+      <article class="industry-card">
+        <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14 M5 12h14"></path></svg></span>
+        <div class="industry-copy">
+          <h3>Healthcare</h3>
+          <p>Communicate new facilities, care initiatives, and expert perspectives with accurate, audience-appropriate messaging.</p>
+        </div>
+      </article>
+      <article class="industry-card">
+        <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-4 9 4-9 4z M6 11v5l6 3 6-3v-5"></path></svg></span>
+        <div class="industry-copy">
+          <h3>Education &amp; EdTech</h3>
+          <p>Give new programmes, campus initiatives, and institutional milestones a story that matters to students, parents, and educators.</p>
+        </div>
+      </article>
+      <article class="industry-card">
+        <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7 M6 10v10h12V10 M10 20v-5h4v5"></path></svg></span>
+        <div class="industry-copy">
+          <h3>Real Estate</h3>
+          <p>Build a clear story around project milestones, expansion announcements, or an informed point of view on the property market.</p>
+        </div>
+      </article>
+      <article class="industry-card">
+        <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l2 12H3z M9 9V7a3 3 0 0 1 6 0v2"></path></svg></span>
+        <div class="industry-copy">
+          <h3>Consumer Brands &amp; FMCG</h3>
+          <p>Connect product launches, seasonal campaigns, and brand stories to what shoppers and trade publications care about.</p>
+        </div>
+      </article>
+      <article class="industry-card">
+        <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16 M7 16v-4 M12 16V9 M17 16V5"></path></svg></span>
+        <div class="industry-copy">
+          <h3>Finance &amp; Fintech</h3>
+          <p>Make complex offerings and developments easier to understand through plain-language messaging and informed executive commentary.</p>
+        </div>
+      </article>
+      <article class="industry-card">
+        <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18l5-5 3 3 6-8 M14 8h5v5"></path></svg></span>
+        <div class="industry-copy">
+          <h3>Startups &amp; SMEs</h3>
+          <p>Prepare for launches, funding news, and growth milestones with a clear founder story and targeted media outreach.</p>
+        </div>
+      </article>
+      <article class="industry-card">
+        <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V5h9v15 M14 10h5v10 M3 20h18 M8 9h3 M8 13h3 M8 17h3"></path></svg></span>
+        <div class="industry-copy">
+          <h3>Corporate &amp; Enterprise</h3>
+          <p>Align leadership messaging, company announcements, and stakeholder communications during periods of change.</p>
+        </div>
+      </article>
+    </div>
+    <div class="industry-cta">
+      <button class="button primary" type="button" aria-haspopup="dialog" data-enquiry="plan">Get My Industry PR Plan</button>
+    </div>
+  </div>
+</section>
+<section class="pr-process" id="pr-process" aria-labelledby="process-title">
+  <div class="frame">
+    <div class="showcase-heading">
+      <h2 id="process-title">How Our PR Process Works</h2>
+      <p>See what happens after your first enquiry and how your campaign moves from a brief to media outreach.</p>
+    </div>
+    <ol class="process-steps">
+      <li>
+        <span class="process-number" aria-hidden="true">1</span>
+        <h3>Discovery</h3>
+        <p>We discuss your goals, priorities, audiences, and upcoming announcements to agree on what the campaign should achieve.</p>
+      </li>
+      <li>
+        <span class="process-number" aria-hidden="true">2</span>
+        <h3>Research</h3>
+        <p>We review your industry, competitors, and relevant media coverage to identify credible story angles and outlets.</p>
+      </li>
+      <li>
+        <span class="process-number" aria-hidden="true">3</span>
+        <h3>Strategy</h3>
+        <p>We turn the research into a plan with key messages, a media shortlist, and a schedule for pitches and announcements.</p>
+      </li>
+      <li>
+        <span class="process-number" aria-hidden="true">4</span>
+        <h3>Outreach &amp; Reporting</h3>
+        <p>We pitch journalists, coordinate follow-ups, and share what was pitched, where coverage appeared, and what to pursue next.</p>
+      </li>
+    </ol>
+    <div class="process-action">
+      <button class="button primary" type="button" aria-haspopup="dialog" data-enquiry="plan">Get My PR Plan</button>
+    </div>
+  </div>
+</section>
+<section class="client-reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="frame">
+    <div class="reviews-heading">
+      <div>
+        <h2 id="reviews-title">What Our Clients Say</h2>
+        <p>Client testimonials published on the Twenty7 Inc. website.</p>
+      </div>
+      <div class="review-controls" hidden>
+        <button type="button" data-review-step="-1" aria-label="Previous reviews" aria-controls="review-track">‹</button>
+        <button type="button" data-review-step="1" aria-label="Next reviews" aria-controls="review-track">›</button>
+      </div>
+    </div>
+    <a class="google-rating" href="https://www.google.com/maps?cid=11950233547571226497" target="_blank" rel="noopener" aria-label="Google rating 4.5 out of 5 from 47 reviews. Open Google Maps.">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="#4285F4" d="M43.61 24.46c0-1.36-.12-2.66-.35-3.92H24v7.43h11a9.4 9.4 0 0 1-4.08 6.17v5h6.6c3.86-3.56 6.09-8.8 6.09-14.68Z"/>
+        <path fill="#34A853" d="M24 44c5.5 0 10.12-1.82 13.5-4.94l-6.6-5.01c-1.83 1.22-4.17 1.94-6.9 1.94-5.31 0-9.82-3.58-11.43-8.39H5.76v5.16A20 20 0 0 0 24 44Z"/>
+        <path fill="#FBBC05" d="M12.57 27.6a12.02 12.02 0 0 1 0-7.2v-5.16H5.76a20 20 0 0 0 0 17.52l6.81-5.16Z"/>
+        <path fill="#EA4335" d="M24 12.01c3 0 5.69 1.03 7.81 3.05l5.84-5.84A19.18 19.18 0 0 0 24 4 20 20 0 0 0 5.76 15.24l6.81 5.16c1.61-4.81 6.12-8.39 11.43-8.39Z"/>
+      </svg>
+      <span><strong>4.5 / 5 on Google</strong><small>47 reviews · View on Google Maps</small></span>
+    </a>
+    <ul class="review-track" id="review-track" tabindex="0" aria-label="Client testimonials">
+      <li class="review-card">
+        <div class="review-author">
+          <span class="review-avatar" aria-hidden="true">HB</span>
+          <div><h3>Dr. Harilal Bhaskar</h3><p>Co-founder, Leucine Rich Bio</p></div>
+        </div>
+        <p>Credits Twenty7 Inc. with increasing the brand’s media visibility and praises the team’s PR strategy and communication.</p>
+      </li>
+      <li class="review-card">
+        <div class="review-author">
+          <span class="review-avatar" aria-hidden="true">SB</span>
+          <div><h3>Saurav Bhaik</h3><p>Founder &amp; CEO, Tagbin</p></div>
+        </div>
+        <p>Describes the team as responsive and professional, with a strong understanding of brand PR.</p>
+      </li>
+      <li class="review-card">
+        <div class="review-author">
+          <span class="review-avatar" aria-hidden="true">DD</span>
+          <div><h3>Dr. Debojyoti Dhar</h3><p>COO &amp; National Coordinator, I-STEM</p></div>
+        </div>
+        <p>Says the team handled media relations professionally and helped improve brand visibility during the campaign.</p>
+      </li>
+      <li class="review-card">
+        <div class="review-author">
+          <span class="review-avatar" aria-hidden="true">RS</span>
+          <div><h3>Ravin Saluja</h3><p>Managing Director, Sterling Agro Industries Limited</p></div>
+        </div>
+        <p>Highlights the team’s understanding of branding and media outreach, as well as the quality of the execution.</p>
+      </li>
+      <li class="review-card">
+        <div class="review-author">
+          <span class="review-avatar" aria-hidden="true">AG</span>
+          <div><h3>Ajay Gupta</h3><p>Founder &amp; CEO, Bachpan Play Schools &amp; Rishihood University</p></div>
+        </div>
+        <p>Credits the team’s creative, results-focused PR work with strengthening the brand’s presence.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="office-contact" id="contact" aria-labelledby="contact-title">
+  <div class="frame">
+    <div class="showcase-heading">
+      <h2 id="contact-title">Contact Twenty7 Inc.</h2>
+      <p>Get in touch with our PR team or find our New Delhi office on the map.</p>
+    </div>
+    <div class="office-layout">
+      <div class="card office-enquiry">
+        <h3>Tell Us About Your PR Needs</h3>
+        <p>Share your details and request a call from our team.</p>
+        <form class="lead-form" id="contact-form" method="post" action="/enquiry.php">
+        <input type="hidden" name="website" value="">
+        <p class="form-status" role="status" hidden></p>
+        <input type="hidden" name="enquiry_intent" value="office-enquiry">
+        <div class="fields">
+          <label>Full name <input name="name" autocomplete="name" required placeholder="Your name"></label>
+          <label>Work email <input type="email" name="email" autocomplete="email" required placeholder="you@company.com"></label>
+          <label>Phone number <input type="tel" name="phone" autocomplete="tel" minlength="7" maxlength="24" pattern="(?=(?:[^0-9]*[0-9]){7,})[+0-9\(\)\s\-]{7,24}" required placeholder="+91"></label>
+          <label>Company Name <input name="company" autocomplete="organization" required pattern=".*\S.*" placeholder="Your company name"></label>
+        </div>
+        <button class="button primary" type="submit">Send My Enquiry</button>
+      </form>
+      </div>
+      <div class="office-map">
+        <iframe title="Map of the Twenty7 Inc. office in New Delhi" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.244305889174!2d77.25025447510481!3d28.543873688101865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce16200260313%3A0xa5d7c218b1f06781!2sTwenty7%20Inc%20%7C%20Best%20PR%20Agency%20%26%20Public%20Relations%20Company!5e1!3m2!1sen!2sin!4v1797316435780!5m2!1sen!2sin" width="600" height="450" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <a href="https://www.google.com/maps?cid=11950233547571226497" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="pr-faq" id="faq" aria-labelledby="faq-title">
+  <div class="frame">
+    <div class="showcase-heading">
+      <h2 id="faq-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <details name="pr-faq">
+        <summary>How much does a PR campaign cost?</summary>
+        <p>Pricing depends on your goals, the scope of outreach, the markets you want to reach, and the length of the engagement. Share your brief so we can recommend a scope and prepare a quote.</p>
+      </details>
+      <details name="pr-faq">
+        <summary>How soon can a PR campaign start showing results?</summary>
+        <p>A timely announcement can give journalists a reason to respond quickly. Building a reputation or a consistent media presence usually takes sustained outreach. We discuss timing and milestones when we map out your campaign.</p>
+      </details>
+      <details name="pr-faq">
+        <summary>Can you guarantee coverage in a specific publication?</summary>
+        <p>Journalists and editors decide whether to publish an earned media story. We identify relevant outlets, develop credible pitches, and report on outreach and any coverage that appears.</p>
+      </details>
+      <details name="pr-faq">
+        <summary>Can I hire Twenty7 Inc. for a single launch?</summary>
+        <p>Yes. We can discuss a focused scope for a launch, announcement, or event, including messaging, media outreach, and follow-up. Ongoing PR can cover several milestones over a longer period.</p>
+      </details>
+      <details name="pr-faq">
+        <summary>Do you work with brands outside Delhi NCR?</summary>
+        <p>Yes. Twenty7 Inc. works with clients across India. The campaign scope and media list depend on the locations and audiences you want to reach.</p>
+      </details>
+      <details name="pr-faq">
+        <summary>What should I prepare for the first PR consultation?</summary>
+        <p>Bring a short introduction to your company, your main PR goal, the audience you want to reach, and any dates you are working toward. Existing coverage or brand materials are helpful if you have them.</p>
+      </details>
+    </div>
+    <div class="faq-action">
+      <button class="button primary" type="button" aria-haspopup="dialog" data-enquiry="quote">Get Free Quote</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="page-footer" id="footer">
+  <div class="frame">
+    <div class="footer-layout">
+      <div class="footer-about">
+        <a class="footer-brand" href="#home" aria-label="Twenty7 Inc. home"><img src="xxvii-logo.png" width="186" height="68" alt="Twenty7 Inc."></a>
+        <h2>About Us</h2>
+        <p>Twenty7 Inc. combines creativity and proactive communication to help organisations build and strengthen their brands.</p>
+      </div>
+      <nav aria-label="Footer services">
+        <h2>Our Services</h2>
+        <ul>
+          <li><a href="#services">Public Relations</a></li>
+          <li><a href="#crisis-communications">Crisis Management</a></li>
+          <li><a href="#events-communications">Event Management</a></li>
+          <li>Content Marketing</li>
+          <li>Social Media</li>
+          <li>Digital Marketing</li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer quick links">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#why-choose-us">About Us</a></li>
+          <li><a href="#clients">Clients</a></li>
+          <li><a href="#media">Media Coverage</a></li>
+          <li><a href="#reviews">Client Reviews</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h2>Contact Info</h2>
+        <address>
+          <ul>
+            <li><a href="https://www.google.com/maps?cid=11950233547571226497" target="_blank" rel="noopener">Second Floor, F-10, Block-F, Kalkaji, New Delhi, Delhi 110019</a></li>
+            <li><a href="tel:+919953720444">+91 99537 20444</a></li>
+            <li><a href="mailto:info@twenty7inc.in">info@twenty7inc.in</a></li>
+            <li><a href="https://twenty7inc.in/">twenty7inc.in</a></li>
+          </ul>
+        </address>
+      </div>
+    </div>
+    <p class="footer-copyright">© Twenty7 Inc. All rights reserved.</p>
+  </div>
+</footer>
+<div class="floating-contact" role="group" aria-label="Quick contact">
+  <a class="floating-call" href="tel:+919953720444" aria-label="Call Twenty7 Inc. at +91 99537 20444" title="Call Twenty7 Inc.">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3l-5-2-2 2a13 13 0 0 1-7-7l2-2-2-5Z"></path></svg>
+  </a>
+  <a class="floating-whatsapp" href="https://wa.me/919953720444?text=Hi%20Twenty7%20Inc.%2C%20I%E2%80%99d%20like%20to%20discuss%20PR%20services%20for%20my%20company." target="_blank" rel="noopener noreferrer" aria-label="Chat with Twenty7 Inc. on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.7a9 9 0 0 1-13.3 7.9L3 21l1.4-4.6A9 9 0 1 1 21 11.7Z"></path>
+      <path d="M7 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3l-5-2-2 2a13 13 0 0 1-7-7l2-2-2-5Z" transform="translate(5.7 5.4) scale(.52)" stroke-width="2.5"></path>
+    </svg>
+  </a>
+</div>
+
+
+<dialog class="card enquiry-dialog" id="quote-dialog" aria-labelledby="quote-heading">
+  <button class="close-dialog" type="button" aria-label="Close quote form">×</button>
+  <h2 id="quote-heading">Request Your Free Quote</h2>
+  <p>Share your company details to request PR pricing.</p>
+      <form class="lead-form" id="quote-form" method="post" action="/enquiry.php">
+        <input type="hidden" name="website" value="">
+        <p class="form-status" role="status" hidden></p>
+        <input type="hidden" name="enquiry_intent" value="quote">
+        <div class="fields">
+          <label>Full name <input name="name" autocomplete="name" required placeholder="Your name"></label>
+          <label>Work email <input type="email" name="email" autocomplete="email" required placeholder="you@company.com"></label>
+          <label>Phone number <input type="tel" name="phone" autocomplete="tel" minlength="7" maxlength="24" pattern="(?=(?:[^0-9]*[0-9]){7,})[+0-9\(\)\s\-]{7,24}" required placeholder="+91"></label>
+          <label>Company Name <input name="company" autocomplete="organization" required pattern=".*\S.*" placeholder="Your company name"></label>
+        </div>
+        <button class="button primary" type="submit">Request My Free Quote</button>
+      </form>
+</dialog>
+<dialog class="card enquiry-dialog" id="plan-dialog" aria-labelledby="plan-heading">
+  <button class="close-dialog" type="button" aria-label="Close plan form">×</button>
+  <h2 id="plan-heading">Request Your PR Plan</h2>
+  <p>Share your company details to start planning your PR campaign.</p>
+      <form class="lead-form" id="plan-form" method="post" action="/enquiry.php">
+        <input type="hidden" name="website" value="">
+        <p class="form-status" role="status" hidden></p>
+        <input type="hidden" name="enquiry_intent" value="plan">
+        <input type="hidden" name="service_interest" value="">
+        <div class="fields">
+          <label>Full name <input name="name" autocomplete="name" required placeholder="Your name"></label>
+          <label>Work email <input type="email" name="email" autocomplete="email" required placeholder="you@company.com"></label>
+          <label>Phone number <input type="tel" name="phone" autocomplete="tel" minlength="7" maxlength="24" pattern="(?=(?:[^0-9]*[0-9]){7,})[+0-9\(\)\s\-]{7,24}" required placeholder="+91"></label>
+          <label>Company Name <input name="company" autocomplete="organization" required pattern=".*\S.*" placeholder="Your company name"></label>
+        </div>
+        <button class="button primary" type="submit">Request My PR Plan</button>
+      </form>
+</dialog>
+<script>
+const planDialog = document.querySelector('#plan-dialog');
+const planTitle = planDialog.querySelector('h2');
+const planDescription = planDialog.querySelector('p');
+const defaultPlanTitle = planTitle.textContent;
+const defaultPlanDescription = planDescription.textContent;
+const serviceInterest = planDialog.querySelector('[name="service_interest"]');
+
+document.querySelectorAll('[data-enquiry]').forEach((button) => {
+  const dialog = document.getElementById(button.dataset.enquiry + '-dialog');
+  button.addEventListener('click', () => {
+    if (dialog === planDialog) {
+      const service = button.dataset.service || '';
+      serviceInterest.value = service;
+      planTitle.textContent = service ? 'Enquire About ' + service : defaultPlanTitle;
+      planDescription.textContent = service ? 'Share your details to discuss this service with our PR team.' : defaultPlanDescription;
+    }
+    dialog.showModal();
+    dialog.querySelector('[name="name"]').focus();
+  });
+});
+document.querySelectorAll('.enquiry-dialog').forEach((dialog) => {
+  dialog.querySelector('.close-dialog').addEventListener('click', () => dialog.close());
+});
+const motionButton = document.querySelector('.logos .motion');
+motionButton.addEventListener('click', () => {
+  const paused = document.querySelector('.logos').classList.toggle('is-paused');
+  motionButton.setAttribute('aria-label', paused ? 'Resume logo animation' : 'Pause logo animation');
+  motionButton.firstElementChild.textContent = paused ? '▶' : 'Ⅱ';
+});
+const mediaSlider = document.querySelector('.media-slider');
+const mediaMotion = mediaSlider.querySelector('.motion');
+mediaMotion.addEventListener('click', () => {
+  const paused = mediaSlider.classList.toggle('is-paused');
+  mediaMotion.setAttribute('aria-label', paused ? 'Resume media logos' : 'Pause media logos');
+  mediaMotion.firstElementChild.textContent = paused ? '▶' : 'Ⅱ';
+});
+document.querySelectorAll('.lead-form').forEach((form) => {
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const button = form.querySelector('[type="submit"]');
+    const status = form.querySelector('.form-status');
+    if (button.disabled) return;
+    button.disabled = true;
+    status.hidden = true;
+    try {
+      const response = await fetch(form.action, {method: 'POST', body: new FormData(form)});
+      const result = await response.json();
+      if (response.ok && result.ok) {
+        window.location.assign('/thank-you/');
+        return;
+      }
+      status.textContent = result.message || 'Please try again.';
+    } catch {
+      status.textContent = 'Unable to send your enquiry. Please try again or call +91 99537 20444.';
+    }
+    status.hidden = false;
+    button.disabled = false;
+  });
+});
+
+const reviewTrack = document.querySelector('#review-track');
+const reviewControls = document.querySelector('.review-controls');
+const [reviewPrev, reviewNext] = reviewControls.querySelectorAll('button');
+function updateReviewControls() {
+  const maxScroll = reviewTrack.scrollWidth - reviewTrack.clientWidth;
+  reviewPrev.disabled = reviewTrack.scrollLeft <= 2;
+  reviewNext.disabled = reviewTrack.scrollLeft >= maxScroll - 2;
+}
+reviewControls.hidden = false;
+reviewControls.addEventListener('click', (event) => {
+  const control = event.target.closest('[data-review-step]');
+  if (!control) return;
+  const [firstCard, secondCard] = reviewTrack.children;
+  const step = secondCard.offsetLeft - firstCard.offsetLeft;
+  reviewTrack.scrollBy({left: step * Number(control.dataset.reviewStep)});
+});
+reviewTrack.addEventListener('scroll', updateReviewControls, {passive:true});
+window.addEventListener('resize', updateReviewControls);
+updateReviewControls();
+</script>
+</body>
+</html>
